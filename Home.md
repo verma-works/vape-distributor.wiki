@@ -14,18 +14,13 @@ Smoke & Vape wholesale distributor operating 100+ retail locations in North Flor
 
 ### **Technical Documentation**
 - **[Technical Architecture](Technical-Architecture)** - Detailed technical stack and infrastructure
-- **[API Documentation](API-Documentation)** - REST API specifications and endpoints
-- **[Database Design](Database-Design)** - Database schema and data models
+- ** (TBD) [API Documentation](API-Documentation)** - REST API specifications and endpoints
+- ** (TBD) [Database Design](Database-Design)** - Database schema and data models
 
 ### **Implementation**
 - **[Development Phases](Development-Phases)** - Project timeline and milestone breakdown
-- **[Deployment Guide](Deployment-Guide)** - Infrastructure setup and deployment procedures
-- **[Testing Strategy](Testing-Strategy)** - Testing approach and quality assurance
-
-### **Operations**
-- **[User Guides](User-Guides)** - End-user documentation and training materials
-- **[Admin Manual](Admin-Manual)** - System administration and configuration
-- **[Maintenance](Maintenance)** - Support procedures and troubleshooting
+- ** (TBD)[Deployment Guide](Deployment-Guide)** - Infrastructure setup and deployment procedures
+- **(TBD)[Testing Strategy](Testing-Strategy)** - Testing approach and quality assurance
 
 ---
 
