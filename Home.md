@@ -20,7 +20,7 @@ Smoke & Vape wholesale distributor operating 100+ retail locations in North Flor
 ### **Implementation**
 - **[Development Phases](Development-Phases)** - Project timeline and milestone breakdown
 - ** (TBD)[Deployment Guide](Deployment-Guide)** - Infrastructure setup and deployment procedures
-- **(TBD)[Testing Strategy](Testing-Strategy)** - Testing approach and quality assurance
+- ** (TBD)[Testing Strategy](Testing-Strategy)** - Testing approach and quality assurance
 
 ---
 
