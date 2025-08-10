@@ -5,31 +5,16 @@ Smoke & Vape wholesale distributor operating 100+ retail locations in North Flor
 
 ---
 
-## **📚 Documentation Structure**
+## **Documentation Structure**
 
 ### **Requirements & Planning**
 - **[Business Requirements](Business-Requirements)** - Complete business requirements and scope
 - **[System Architecture](System-Architecture)** - High-level system design and component overview
 - **[Feature Specifications](Feature-Specifications)** - Detailed feature requirements and user stories
 
-### **Technical Documentation**
-- **[Technical Architecture](Technical-Architecture)** - Detailed technical stack and infrastructure
-- **[API Documentation](API-Documentation)** - REST API specifications and endpoints
-- **[Database Design](Database-Design)** - Database schema and data models
-
-### **Implementation**
-- **[Development Phases](Development-Phases)** - Project timeline and milestone breakdown
-- **[Deployment Guide](Deployment-Guide)** - Infrastructure setup and deployment procedures
-- **[Testing Strategy](Testing-Strategy)** - Testing approach and quality assurance
-
-### **Operations**
-- **[User Guides](User-Guides)** - End-user documentation and training materials
-- **[Admin Manual](Admin-Manual)** - System administration and configuration
-- **[Maintenance](Maintenance)** - Support procedures and troubleshooting
-
 ---
 
-## **🎯 Project Goals**
+## **Project Goals**
 
 ### **Primary Objectives**
 - Streamline B2B customer ordering process through self-service iPads
@@ -47,7 +32,7 @@ Smoke & Vape wholesale distributor operating 100+ retail locations in North Flor
 
 ---
 
-## **👥 Stakeholders**
+## **Stakeholders**
 
 ### **Business Users**
 - **B2B Customers** - Retail store owners placing wholesale orders
@@ -63,46 +48,10 @@ Smoke & Vape wholesale distributor operating 100+ retail locations in North Flor
 
 ---
 
-## **🚀 Quick Start**
+## **Quick Start**
 
 ### **For Business Stakeholders**
 1. Review [Business Requirements](Business-Requirements) for project scope
 2. Check [Feature Specifications](Feature-Specifications) for detailed functionality
 3. See [Development Phases](Development-Phases) for timeline expectations
 
-### **For Technical Team**
-1. Study [System Architecture](System-Architecture) for overall design
-2. Review [Technical Architecture](Technical-Architecture) for implementation details
-3. Check [API Documentation](API-Documentation) for integration specifications
-
-### **For Project Management**
-1. Review [Development Phases](Development-Phases) for project planning
-2. Check [Testing Strategy](Testing-Strategy) for quality assurance approach
-3. See [Deployment Guide](Deployment-Guide) for go-live requirements
-
----
-
-## **📞 Project Contacts**
-
-| Role | Contact | Responsibilities |
-|------|---------|------------------|
-| **Project Sponsor** | Business Owner | Business requirements and approvals |
-| **Technical Lead** | Software Architect | Technical decisions and architecture |
-| **Product Owner** | Business Analyst | Feature prioritization and acceptance |
-| **Scrum Master** | Project Manager | Timeline and delivery coordination |
-
----
-
-## **📋 Recent Updates**
-
-| Date | Update | Link |
-|------|--------|------|
-| Aug 2025 | Initial requirements documentation | [Business Requirements](Business-Requirements) |
-| Aug 2025 | System architecture design | [System Architecture](System-Architecture) |
-| Aug 2025 | Technical stack finalization | [Technical Architecture](Technical-Architecture) |
-
----
-
-**Last Updated:** August 10, 2025  
-**Version:** 1.0  
-**Status:** Planning Phase
